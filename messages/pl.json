@@ -1,0 +1,508 @@
+{
+  "Navigation": {
+    "home": "Strona Główna",
+    "chefs": "Szukaj Szefów",
+    "howItWorks": "Jak to działa",
+    "contact": "Kontakt",
+    "login": "Zaloguj się",
+    "profile": "Profil",
+    "bookings": "Rezerwacje",
+    "logout": "Wyloguj"
+  },
+  "Auth": {
+    "login": {
+      "title": "Zaloguj się",
+      "subtitle": "Witaj ponownie! Zaloguj się do swojego konta.",
+      "email": "Adres Email",
+      "password": "Hasło",
+      "remember": "Zapamiętaj mnie",
+      "forgot": "Zapomniałeś hasła?",
+      "submit": "Zaloguj się",
+      "loading": "Logowanie...",
+      "or": "LUB",
+      "google": "Kontynuuj z Google",
+      "facebook": "Kontynuuj z Facebook",
+      "noAccount": "Nie masz konta?",
+      "signupLink": "Zarejestruj się"
+    },
+    "signup": {
+      "title": "Utwórz Konto",
+      "subtitle": "Dołącz do Chef on Demand i zarezerwuj swojego pierwszego szefa!",
+      "name": "Imię i Nazwisko",
+      "email": "Adres Email",
+      "phone": "Numer Telefonu (opcjonalnie)",
+      "password": "Hasło",
+      "passwordHint": "Minimum 6 znaków",
+      "terms": "Akceptuję",
+      "termsLink": "Regulamin i Politykę Prywatności",
+      "termsError": "Musisz zaakceptować regulamin",
+      "submit": "Zarejestruj się",
+      "loading": "Rejestracja...",
+      "hasAccount": "Masz już konto?",
+      "loginLink": "Zaloguj się"
+    }
+  },
+  "Hero": {
+    "title": "Znajdź Idealnego Szefa Kuchni",
+    "subtitle": "Zamów profesjonalnego kucharza do swojego domu. Wyjątkowe doznania kulinarne na wyciągnięcie ręki.",
+    "cta": "Znajdź Szefa",
+    "searchPlaceholder": "Jakiej kuchni szukasz?"
+  },
+  "Categories": {
+    "title": "Odkryj Smaki Świata",
+    "italian": "Włoska",
+    "french": "Francuska",
+    "asian": "Azjatycka",
+    "polish": "Polska",
+    "vegetarian": "Wegetariańska",
+    "fusion": "Fusion"
+  },
+  "WhyChooseUs": {
+    "title": "Dlaczego Chef on Demand?",
+    "subtitle": "Łączymy pasję do gotowania z najwyższymi standardami jakości i bezpieczeństwa",
+    "verified": {
+      "title": "Zweryfikowani Profesjonaliści",
+      "desc": "Każdy szef kuchni przechodzi dokładną weryfikację tożsamości, sprawdzenie przeszłości i ocenę umiejętności kulinarnych."
+    },
+    "personalized": {
+      "title": "Spersonalizowane Menu",
+      "desc": "Twój szef kuchni dostosuje menu do Twoich preferencji, alergii i wymagań dietetycznych, tworząc unikalne doznania kulinarne."
+    },
+    "quality": {
+      "title": "Najwyższa Jakość",
+      "desc": "Używamy tylko najświeższych, lokalnych składników najwyższej jakości. Twój szef zadba o każdy detal."
+    },
+    "safe": {
+      "title": "Bezpieczeństwo i Higiena",
+      "desc": "Wszyscy nasi szefowie posiadają aktualne certyfikaty sanitarne i przestrzegają najwyższych standardów higieny."
+    }
+  },
+  "Statistics": {
+    "title": "Zaufali Nam Tysiące",
+    "subtitle": "Dołącz do rosnącej społeczności miłośników dobrego jedzenia",
+    "chefs": "Zweryfikowanych Szefów",
+    "bookings": "Zrealizowanych Rezerwacji",
+    "rating": "Średnia Ocena",
+    "cities": "Miast w Polsce"
+  },
+  "CTA": {
+    "title": "Gotowy na Wyjątkowe Doznania Kulinarne?",
+    "subtitle": "Zarezerwuj swojego prywatnego szefa kuchni już dziś i odkryj nowy wymiar domowego gotowania.",
+    "browseChefs": "Przeglądaj Szefów",
+    "becomeChef": "Zostań Szefem"
+  },
+  "HowItWorks": {
+    "title": "Jak to działa?",
+    "step1Title": "Przeglądaj Szefów",
+    "step1Desc": "Odkryj utalentowanych kucharzy w Twojej okolicy.",
+    "step2Title": "Wybierz i Zarezerwuj",
+    "step2Desc": "Wybierz menu i termin, który Ci odpowiada.",
+    "step3Title": "Ciesz się Posiłkiem",
+    "step3Desc": "Zrelaksuj się, podczas gdy szef kuchni gotuje dla Ciebie."
+  },
+  "Testimonials": {
+    "title": "Co mówią nasi klienci"
+  },
+  "Footer": {
+    "about": "O Nas",
+    "aboutDesc": "Chef on Demand to wiodąca platforma w Polsce łącząca pasjonatów jedzenia z najlepszymi prywatnymi kucharzami. Tworzymy niezapomniane chwile przy stole.",
+    "forChefs": "Dla Szefów",
+    "locations": "Popularne Lokalizacje",
+    "cuisines": "Kuchnie",
+    "legal": "Prawne",
+    "help": "Pomoc",
+    "contact": "Kontakt",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "newsletterTitle": "Zapisz się do newslettera",
+    "newsletterDesc": "Otrzymuj najnowsze przepisy i oferty specjalne.",
+    "links": {
+      "story": "Nasza Historia",
+      "careers": "Kariera",
+      "press": "Dla Prasy",
+      "blog": "Blog Kulinarny",
+      "join": "Dołącz jako Szef",
+      "resources": "Strefa Szefa",
+      "privacy": "Polityka Prywatności",
+      "terms": "Regulamin"
+    }
+  },
+  "Cuisines": {
+    "italian": {
+      "title": "Kuchnia Włoska",
+      "description": "Poczuj smak prawdziwych Włoch w swoim domu. Od ręcznie robionej pasty po autentyczną pizzę i wykwintne risotto."
+    },
+    "french": {
+      "title": "Kuchnia Francuska",
+      "description": "Elegancja i wyrafinowanie na Twoim talerzu. Klasyczne francuskie techniki i smaki przygotowane przez mistrzów."
+    },
+    "asian": {
+      "title": "Kuchnia Azjatycka",
+      "description": "Egzotyczna podróż kulinarna. Sushi, tajskie curry, wietnamskie pho i wiele innych orientalnych specjałów."
+    },
+    "polish": {
+      "title": "Kuchnia Polska",
+      "description": "Tradycyjne polskie smaki w nowoczesnym wydaniu. Pierogi, żurek i dziczyzna jakich jeszcze nie jadłeś."
+    },
+    "vegetarian": {
+      "title": "Kuchnia Wegetariańska",
+      "description": "Kreatywne i zdrowe dania bez mięsa. Pełnia smaku ze świeżych warzyw, ziół i lokalnych produktów."
+    },
+    "fusion": {
+      "title": "Kuchnia Fusion",
+      "description": "Odważne połączenia smaków z różnych stron świata. Niespodziewane kompozycje, które zachwycą Twoje podniebienie."
+    }
+  },
+  "Locations": {
+    "warszawa": {
+      "title": "Szefowie Kuchni w Warszawie",
+      "description": "Najlepsi prywatni kucharze w stolicy. Zamów wykwintną kolację w Warszawie i okolicach."
+    },
+    "krakow": {
+      "title": "Szefowie Kuchni w Krakowie",
+      "description": "Kulinarna magia w sercu Małopolski. Odkryj szefów kuchni dostępnych w Krakowie."
+    },
+    "wroclaw": {
+      "title": "Szefowie Kuchni we Wrocławiu",
+      "description": "Nowoczesna gastronomia w Mieście Spotkań. Znajdź swojego szefa kuchni we Wrocławiu."
+    },
+    "gdansk": {
+      "title": "Szefowie Kuchni w Gdańsku",
+      "description": "Świeże ryby i morskie inspiracje. Prywatni kucharze dostępni w Trójmieście."
+    },
+    "poznan": {
+      "title": "Szefowie Kuchni w Poznaniu",
+      "description": "Wielkopolskie smaki i nie tylko. Zamów profesjonalnego kucharza w Poznaniu."
+    }
+  },
+  "Pages": {
+    "about": {
+      "title": "O Nas",
+      "content": "Jesteśmy pasjonatami, którzy wierzą, że najlepsze jedzenie to to, którym dzielimy się z bliskimi. Chef on Demand powstało z miłości do kulinariów i chęci przeniesienia restauracyjnego doświadczenia do domowego zacisza."
+    },
+    "story": {
+      "title": "Nasza Historia",
+      "content": "Wszystko zaczęło się w 2023 roku od prostego pomysłu: dlaczego zamawianie prywatnego szefa kuchni jest tak trudne? Postanowiliśmy to zmienić, tworząc platformę dostępną dla każdego."
+    },
+    "careers": {
+      "title": "Kariera",
+      "content": "Dołącz do naszego zespołu! Szukamy utalentowanych osób, które chcą zmieniać świat gastronomii."
+    },
+    "press": {
+      "title": "Dla Prasy",
+      "content": "Materiały prasowe, logotypy i kontakt dla mediów. Dowiedz się więcej o naszej misji."
+    },
+    "blog": {
+      "title": "Blog Kulinarny",
+      "content": "Inspiracje, przepisy i wywiady z naszymi szefami kuchni. Odkryj świat smaków z Chef on Demand."
+    },
+    "join": {
+      "title": "Dołącz jako Szef",
+      "content": "Jesteś utalentowanym kucharzem? Dołącz do naszej platformy i gotuj dla wspaniałych gości na własnych zasadach."
+    },
+    "resources": {
+      "title": "Strefa Szefa",
+      "content": "Narzędzia, poradniki i wsparcie dla naszych partnerów. Rozwijaj swój biznes z nami."
+    }
+  },
+  "ChefRegistration": {
+    "intro": {
+      "title": "Aplikacja dla Szefa Kuchni",
+      "welcome": "Witamy! Dziękujemy za zainteresowanie dołączeniem do naszej platformy. Ten szczegółowy profil pomoże nam zweryfikować Twój profesjonalizm, zapewnić bezpieczeństwo naszym klientom i dopasować Cię do idealnych zleceń w Polsce.",
+      "note": "Prosimy o dokładne wypełnienie wszystkich sekcji. Proces obejmuje weryfikację tożsamości i sprawdzenie przeszłości."
+    },
+    "stages": {
+      "1": "Tożsamość",
+      "2": "Profil",
+      "3": "Logistyka",
+      "4": "Prawne",
+      "5": "Finalizacja"
+    },
+    "stage1": {
+      "title": "Etap 1: Tożsamość i Weryfikacja",
+      "subtitle": "Dane te zostaną użyte do oficjalnych sprawdzeń i bezpiecznego logowania.",
+      "fullName": "Pełne Imię i Nazwisko (jak w dokumencie)",
+      "dob": "Data Urodzenia",
+      "pesel": "Numer PESEL",
+      "address": "Adres Zamieszkania w Polsce",
+      "phone": "Numer Telefonu",
+      "email": "Adres Email",
+      "idType": "Rodzaj Dokumentu",
+      "idNumber": "Numer Dokumentu",
+      "idFront": "Przód Dokumentu",
+      "idBack": "Tył Dokumentu",
+      "idSelfie": "Selfie z Dokumentem",
+      "taxType": "Forma Rozliczenia",
+      "nip": "Numer NIP",
+      "companyName": "Nazwa Firmy",
+      "iban": "Numer Konta Bankowego (IBAN)",
+      "options": {
+        "dowod": "Dowód Osobisty",
+        "passport": "Paszport",
+        "karta": "Karta Pobytu",
+        "jdg": "Działalność Gospodarcza (JDG)",
+        "contract": "Umowa Zlecenie / O Dzieło"
+      }
+    },
+    "stage2": {
+      "title": "Etap 2: Profil Zawodowy i Ekspertyza",
+      "yearsExp": "Lata Doświadczenia Zawodowego",
+      "education": "Formalne Wykształcenie Kulinarne",
+      "institution": "Nazwa Instytucji i Kwalifikacje",
+      "employment": "Poprzednie Znaczące Zatrudnienie",
+      "certs": "Certyfikaty",
+      "cuisine": "Główne Specjalizacje Kulinarne",
+      "dietary": "Diety Specjalne",
+      "style": "Opisz swój styl gotowania (3 zdania)",
+      "services": "Oferowane Usługi",
+      "options": {
+        "yes": "Tak",
+        "no": "Nie",
+        "sanepid": "Książeczka Sanepid",
+        "haccp": "Szkolenie HACCP",
+        "health": "Badania Lekarskie",
+        "firstaid": "Pierwsza Pomoc",
+        "romantic": "Kolacje Romantyczne (2 os.)",
+        "family": "Obiady Rodzinne (4-6 os.)",
+        "party": "Przyjęcia (7+ os.)",
+        "business": "Lunche Biznesowe",
+        "lessons": "Lekcje Gotowania",
+        "mealprep": "Meal Prep",
+        "events": "Imprezy Okolicznościowe",
+        "corporate": "Eventy Firmowe"
+      }
+    },
+    "stage3": {
+      "title": "Etap 3: Logistyka i Sprzęt",
+      "radius": "Promień działania (km)",
+      "transport": "Transport",
+      "availability": "Dostępność",
+      "equipment": "Sprzęt i Składniki",
+      "portable": "Posiadasz własny sprzęt przenośny?",
+      "shopping": "Zakupy",
+      "rate": "Stawka godzinowa (PLN)",
+      "minHours": "Minimalna liczba godzin",
+      "cancellation": "Polityka Anulowania",
+      "options": {
+        "car": "Samochód",
+        "motorcycle": "Motocykl",
+        "public": "Komunikacja Miejska",
+        "bringAll": "Przywożę wszystko",
+        "bringEquip": "Tylko sprzęt",
+        "useClient": "Używam sprzętu klienta",
+        "shopClient": "Klient robi zakupy",
+        "shopReimburse": "Robię zakupy (zwrot kosztów)",
+        "shopInclude": "Wliczone w cenę"
+      }
+    },
+    "stage4": {
+      "title": "Etap 4: Kwestie Prawne i Bezpieczeństwo",
+      "insurance": "Ubezpieczenie OC",
+      "uploadInsurance": "Wgraj Certyfikat OC",
+      "taxConfirm": "Rozumiem, że jestem odpowiedzialny za własne rozliczenia podatkowe i ZUS.",
+      "sanepidConfirm": "Potwierdzam posiadanie ważnej książeczki Sanepid.",
+      "hygieneConfirm": "Zobowiązuję się do przestrzegania najwyższych standardów higieny.",
+      "physicalConfirm": "Jestem fizycznie zdolny do wykonywania obowiązków."
+    },
+    "stage5": {
+      "title": "Etap 5: Finalizacja",
+      "headshot": "Zdjęcie Profilowe",
+      "portfolio": "Zdjęcia Dań (Portfolio)",
+      "socials": "Link do Instagrama/Strony",
+      "backgroundCheck": "Wyrażam zgodę na weryfikację w Krajowym Rejestrze Karnym (KRK).",
+      "agreement": "Akceptuję Umowę Szefa, Regulamin i Politykę Prywatności.",
+      "marketing": "Zgadzam się na otrzymywanie ofert marketingowych.",
+      "source": "Skąd o nas wiesz?",
+      "submit": "APLIKUJ O WERYFIKACJĘ"
+    }
+  },
+  "CuisinePages": {
+    "common": {
+      "findChef": "Znajdź Szefa Kuchni",
+      "aboutTitle": "O Tej Kuchni",
+      "popularDishes": "Popularne Dania",
+      "availableChefs": "Dostępni Szefowie Kuchni",
+      "chefsSubtitle": "Nasi zweryfikowani szefowie specjalizujący się w tej kuchni",
+      "reviews": "opinii",
+      "viewProfile": "Zobacz Profil",
+      "viewAllChefs": "Zobacz Wszystkich Szefów",
+      "ctaTitle": "Zarezerwuj Swojego Szefa Już Dziś",
+      "ctaSubtitle": "Doświadcz autentycznych smaków przygotowanych przez profesjonalnego szefa w zaciszu swojego domu",
+      "bookNow": "Zarezerwuj Teraz"
+    },
+    "italian": {
+      "title": "Kuchnia Włoska",
+      "subtitle": "Autentyczne smaki Włoch w Twoim domu",
+      "description": "Kuchnia włoska to symfonia świeżych składników, prostoty i pasji. Od ręcznie robionej pasty po aromatyczną pizzę z pieca, każde danie opowiada historię regionalnych tradycji i rodzinnych przepisów przekazywanych przez pokolenia.",
+      "features": [
+        "Świeże, importowane składniki",
+        "Tradycyjne techniki przygotowania",
+        "Regionalne specjalności"
+      ],
+      "chefs": [
+        {
+          "specialty": "Pasta & Risotto"
+        },
+        {
+          "specialty": "Pizza Napoletana"
+        },
+        {
+          "specialty": "Kuchnia Toskańska"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Pasta Carbonara",
+          "description": "Klasyczny rzymski przepis z guanciale, jajkami i pecorino"
+        },
+        {
+          "name": "Pizza Margherita",
+          "description": "Tradycyjna pizza z San Marzano, mozzarellą i bazylią"
+        },
+        {
+          "name": "Risotto ai Funghi",
+          "description": "Kremowe risotto z dzikimi grzybami i parmezanem"
+        }
+      ]
+    },
+    "asian": {
+      "title": "Kuchnia Azjatycka",
+      "subtitle": "Egzotyczna podróż przez smaki Azji",
+      "description": "Kuchnia azjatycka to fascynująca mozaika smaków, aromatów i technik kulinarnych. Od delikatnego sushi po pikantne curry, każdy region Azji oferuje unikalne doznania kulinarne.",
+      "features": [
+        "Świeże, egzotyczne składniki",
+        "Autentyczne przyprawy",
+        "Różnorodne techniki gotowania"
+      ],
+      "chefs": [
+        {
+          "specialty": "Sushi & Sashimi"
+        },
+        {
+          "specialty": "Tajskie Curry"
+        },
+        {
+          "specialty": "Ramen & Pho"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Sushi Omakase",
+          "description": "Wybór szefa - najświeższa ryba i owoce morza"
+        },
+        {
+          "name": "Pad Thai",
+          "description": "Klasyczny tajski makaron smażony z krewetkami"
+        },
+        {
+          "name": "Ramen Tonkotsu",
+          "description": "Bogaty bulion wieprzowy z makaronem i jajkiem"
+        }
+      ]
+    },
+    "polish": {
+      "title": "Kuchnia Polska",
+      "subtitle": "Tradycyjne smaki w nowoczesnym wydaniu",
+      "description": "Kuchnia polska to bogactwo smaków wywodzących się z wielowiekowych tradycji. Od sycących pierogów po aromatyczny bigos, każde danie niesie ze sobą historię polskiej kultury kulinarnej.",
+      "features": [
+        "Lokalne, sezonowe składniki",
+        "Tradycyjne przepisy",
+        "Nowoczesna prezentacja"
+      ],
+      "chefs": [
+        {
+          "specialty": "Pierogi & Kluski"
+        },
+        {
+          "specialty": "Dziczyzna"
+        },
+        {
+          "specialty": "Zupy Tradycyjne"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Pierogi Ruskie",
+          "description": "Ręcznie robione pierogi z serem i ziemniakami"
+        },
+        {
+          "name": "Żurek Staropolski",
+          "description": "Tradycyjna zupa na zakwasie z kiełbasą i jajkiem"
+        },
+        {
+          "name": "Polędwica z Dzika",
+          "description": "Dziczyzna z sosem żurawinowym i kluskami śląskimi"
+        }
+      ]
+    },
+    "french": {
+      "title": "Kuchnia Francuska",
+      "subtitle": "Elegancja i wyrafinowanie na Twoim talerzu",
+      "description": "Kuchnia francuska to sztuka kulinarna w najczystszej postaci. Precyzyjne techniki, najwyższej jakości składniki i niezrównana prezentacja czynią z każdego posiłku prawdziwe dzieło sztuki.",
+      "features": [
+        "Klasyczne techniki kulinarne",
+        "Premium składniki",
+        "Wykwintna prezentacja"
+      ],
+      "chefs": [
+        {
+          "specialty": "Haute Cuisine"
+        },
+        {
+          "specialty": "Patisserie"
+        },
+        {
+          "specialty": "Bistro Classics"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Coq au Vin",
+          "description": "Kurczak duszony w czerwonym winie z grzybami"
+        },
+        {
+          "name": "Bouillabaisse",
+          "description": "Prowansalska zupa rybna z szafranem"
+        },
+        {
+          "name": "Crème Brûlée",
+          "description": "Klasyczny deser z waniliowym kremem i karmelem"
+        }
+      ]
+    },
+    "vegetarian": {
+      "title": "Kuchnia Wegetariańska",
+      "subtitle": "Pełnia smaku bez mięsa",
+      "description": "Kuchnia wegetariańska to dowód na to, że dania bez mięsa mogą być równie smakowite, sycące i kreatywne. Świeże warzywa, aromatyczne zioła i różnorodne rośliny strączkowe tworzą nieskończone możliwości kulinarnych kompozycji.",
+      "features": [
+        "Świeże, organiczne warzywa",
+        "Kreatywne kompozycje",
+        "Pełnowartościowe posiłki"
+      ],
+      "chefs": [
+        {
+          "specialty": "Plant-Based Cuisine"
+        },
+        {
+          "specialty": "Vegan Gourmet"
+        },
+        {
+          "specialty": "Zdrowe Odżywianie"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Buddha Bowl",
+          "description": "Kolorowa miska pełna warzyw, quinoa i hummusu"
+        },
+        {
+          "name": "Lasagne Warzywne",
+          "description": "Warstwowa zapiekanka z warzywami i beszamelem"
+        },
+        {
+          "name": "Risotto ze Szparagami",
+          "description": "Kremowe risotto z zielonymi szparagami i parmezanem"
+        }
+      ]
+    }
+  }
+}

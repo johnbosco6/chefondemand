@@ -1,0 +1,192 @@
+{
+    "CuisinePages": {
+        "common": {
+            "findChef": "Znajdź Szefa Kuchni",
+            "aboutTitle": "O Tej Kuchni",
+            "popularDishes": "Popularne Dania",
+            "availableChefs": "Dostępni Szefowie Kuchni",
+            "chefsSubtitle": "Nasi zweryfikowani szefowie specjalizujący się w tej kuchni",
+            "reviews": "opinii",
+            "viewProfile": "Zobacz Profil",
+            "viewAllChefs": "Zobacz Wszystkich Szefów",
+            "ctaTitle": "Zarezerwuj Swojego Szefa Już Dziś",
+            "ctaSubtitle": "Doświadcz autentycznych smaków przygotowanych przez profesjonalnego szefa w zaciszu swojego domu",
+            "bookNow": "Zarezerwuj Teraz"
+        },
+        "italian": {
+            "title": "Kuchnia Włoska",
+            "subtitle": "Autentyczne smaki Włoch w Twoim domu",
+            "description": "Kuchnia włoska to symfonia świeżych składników, prostoty i pasji. Od ręcznie robionej pasty po aromatyczną pizzę z pieca, każde danie opowiada historię regionalnych tradycji i rodzinnych przepisów przekazywanych przez pokolenia.",
+            "features": [
+                "Świeże, importowane składniki",
+                "Tradycyjne techniki przygotowania",
+                "Regionalne specjalności"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Pasta & Risotto"
+                },
+                {
+                    "specialty": "Pizza Napoletana"
+                },
+                {
+                    "specialty": "Kuchnia Toskańska"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Pasta Carbonara",
+                    "description": "Klasyczny rzymski przepis z guanciale, jajkami i pecorino"
+                },
+                {
+                    "name": "Pizza Margherita",
+                    "description": "Tradycyjna pizza z San Marzano, mozzarellą i bazylią"
+                },
+                {
+                    "name": "Risotto ai Funghi",
+                    "description": "Kremowe risotto z dzikimi grzybami i parmezanem"
+                }
+            ]
+        },
+        "asian": {
+            "title": "Kuchnia Azjatycka",
+            "subtitle": "Egzotyczna podróż przez smaki Azji",
+            "description": "Kuchnia azjatycka to fascynująca mozaika smaków, aromatów i technik kulinarnych. Od delikatnego sushi po pikantne curry, każdy region Azji oferuje unikalne doznania kulinarne.",
+            "features": [
+                "Świeże, egzotyczne składniki",
+                "Autentyczne przyprawy",
+                "Różnorodne techniki gotowania"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Sushi & Sashimi"
+                },
+                {
+                    "specialty": "Tajskie Curry"
+                },
+                {
+                    "specialty": "Ramen & Pho"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Sushi Omakase",
+                    "description": "Wybór szefa - najświeższa ryba i owoce morza"
+                },
+                {
+                    "name": "Pad Thai",
+                    "description": "Klasyczny tajski makaron smażony z krewetkami"
+                },
+                {
+                    "name": "Ramen Tonkotsu",
+                    "description": "Bogaty bulion wieprzowy z makaronem i jajkiem"
+                }
+            ]
+        },
+        "polish": {
+            "title": "Kuchnia Polska",
+            "subtitle": "Tradycyjne smaki w nowoczesnym wydaniu",
+            "description": "Kuchnia polska to bogactwo smaków wywodzących się z wielowiekowych tradycji. Od sycących pierogów po aromatyczny bigos, każde danie niesie ze sobą historię polskiej kultury kulinarnej.",
+            "features": [
+                "Lokalne, sezonowe składniki",
+                "Tradycyjne przepisy",
+                "Nowoczesna prezentacja"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Pierogi & Kluski"
+                },
+                {
+                    "specialty": "Dziczyzna"
+                },
+                {
+                    "specialty": "Zupy Tradycyjne"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Pierogi Ruskie",
+                    "description": "Ręcznie robione pierogi z serem i ziemniakami"
+                },
+                {
+                    "name": "Żurek Staropolski",
+                    "description": "Tradycyjna zupa na zakwasie z kiełbasą i jajkiem"
+                },
+                {
+                    "name": "Polędwica z Dzika",
+                    "description": "Dziczyzna z sosem żurawinowym i kluskami śląskimi"
+                }
+            ]
+        },
+        "french": {
+            "title": "Kuchnia Francuska",
+            "subtitle": "Elegancja i wyrafinowanie na Twoim talerzu",
+            "description": "Kuchnia francuska to sztuka kulinarna w najczystszej postaci. Precyzyjne techniki, najwyższej jakości składniki i niezrównana prezentacja czynią z każdego posiłku prawdziwe dzieło sztuki.",
+            "features": [
+                "Klasyczne techniki kulinarne",
+                "Premium składniki",
+                "Wykwintna prezentacja"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Haute Cuisine"
+                },
+                {
+                    "specialty": "Patisserie"
+                },
+                {
+                    "specialty": "Bistro Classics"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Coq au Vin",
+                    "description": "Kurczak duszony w czerwonym winie z grzybami"
+                },
+                {
+                    "name": "Bouillabaisse",
+                    "description": "Prowansalska zupa rybna z szafranem"
+                },
+                {
+                    "name": "Crème Brûlée",
+                    "description": "Klasyczny deser z waniliowym kremem i karmelem"
+                }
+            ]
+        },
+        "vegetarian": {
+            "title": "Kuchnia Wegetariańska",
+            "subtitle": "Pełnia smaku bez mięsa",
+            "description": "Kuchnia wegetariańska to dowód na to, że dania bez mięsa mogą być równie smakowite, sycące i kreatywne. Świeże warzywa, aromatyczne zioła i różnorodne rośliny strączkowe tworzą nieskończone możliwości kulinarnych kompozycji.",
+            "features": [
+                "Świeże, organiczne warzywa",
+                "Kreatywne kompozycje",
+                "Pełnowartościowe posiłki"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Plant-Based Cuisine"
+                },
+                {
+                    "specialty": "Vegan Gourmet"
+                },
+                {
+                    "specialty": "Zdrowe Odżywianie"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Buddha Bowl",
+                    "description": "Kolorowa miska pełna warzyw, quinoa i hummusu"
+                },
+                {
+                    "name": "Lasagne Warzywne",
+                    "description": "Warstwowa zapiekanka z warzywami i beszamelem"
+                },
+                {
+                    "name": "Risotto ze Szparagami",
+                    "description": "Kremowe risotto z zielonymi szparagami i parmezanem"
+                }
+            ]
+        }
+    }
+}

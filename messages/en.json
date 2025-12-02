@@ -1,0 +1,508 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "chefs": "Find Chefs",
+    "howItWorks": "How it Works",
+    "contact": "Contact",
+    "login": "Login",
+    "profile": "Profile",
+    "bookings": "Bookings",
+    "logout": "Logout"
+  },
+  "Auth": {
+    "login": {
+      "title": "Login",
+      "subtitle": "Welcome back! Log in to your account.",
+      "email": "Email Address",
+      "password": "Password",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Login",
+      "loading": "Logging in...",
+      "or": "OR",
+      "google": "Continue with Google",
+      "facebook": "Continue with Facebook",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Sign up"
+    },
+    "signup": {
+      "title": "Create Account",
+      "subtitle": "Join Chef on Demand and book your first chef!",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number (optional)",
+      "password": "Password",
+      "passwordHint": "Minimum 6 characters",
+      "terms": "I accept the",
+      "termsLink": "Terms of Service and Privacy Policy",
+      "termsError": "You must accept the terms",
+      "submit": "Sign Up",
+      "loading": "Signing up...",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Login"
+    }
+  },
+  "Hero": {
+    "title": "Find Your Perfect Chef",
+    "subtitle": "Book a professional chef for your home. Exceptional culinary experiences at your fingertips.",
+    "cta": "Find a Chef",
+    "searchPlaceholder": "What cuisine are you looking for?"
+  },
+  "Categories": {
+    "title": "Discover World Flavors",
+    "italian": "Italian",
+    "french": "French",
+    "asian": "Asian",
+    "polish": "Polish",
+    "vegetarian": "Vegetarian",
+    "fusion": "Fusion"
+  },
+  "WhyChooseUs": {
+    "title": "Why Chef on Demand?",
+    "subtitle": "We combine passion for cooking with the highest standards of quality and safety",
+    "verified": {
+      "title": "Verified Professionals",
+      "desc": "Every chef undergoes thorough identity verification, background checks, and culinary skills assessment."
+    },
+    "personalized": {
+      "title": "Personalized Menus",
+      "desc": "Your chef will customize the menu to your preferences, allergies, and dietary requirements, creating unique culinary experiences."
+    },
+    "quality": {
+      "title": "Highest Quality",
+      "desc": "We use only the freshest, local ingredients of the highest quality. Your chef will take care of every detail."
+    },
+    "safe": {
+      "title": "Safety & Hygiene",
+      "desc": "All our chefs have current sanitary certificates and adhere to the highest hygiene standards."
+    }
+  },
+  "Statistics": {
+    "title": "Trusted by Thousands",
+    "subtitle": "Join the growing community of food lovers",
+    "chefs": "Verified Chefs",
+    "bookings": "Completed Bookings",
+    "rating": "Average Rating",
+    "cities": "Cities in Poland"
+  },
+  "CTA": {
+    "title": "Ready for Exceptional Culinary Experiences?",
+    "subtitle": "Book your private chef today and discover a new dimension of home cooking.",
+    "browseChefs": "Browse Chefs",
+    "becomeChef": "Become a Chef"
+  },
+  "HowItWorks": {
+    "title": "How it Works?",
+    "step1Title": "Browse Chefs",
+    "step1Desc": "Discover talented chefs in your area.",
+    "step2Title": "Select & Book",
+    "step2Desc": "Choose a menu and date that suits you.",
+    "step3Title": "Enjoy Your Meal",
+    "step3Desc": "Relax while the chef cooks for you."
+  },
+  "Testimonials": {
+    "title": "What our clients say"
+  },
+  "Footer": {
+    "about": "About Us",
+    "aboutDesc": "Chef on Demand is Poland's leading platform connecting food lovers with top private chefs. We create unforgettable moments at your table.",
+    "forChefs": "For Chefs",
+    "locations": "Popular Locations",
+    "cuisines": "Cuisines",
+    "legal": "Legal",
+    "help": "Help",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "newsletterTitle": "Subscribe to newsletter",
+    "newsletterDesc": "Get the latest recipes and special offers.",
+    "links": {
+      "story": "Our Story",
+      "careers": "Careers",
+      "press": "Press",
+      "blog": "Culinary Blog",
+      "join": "Join as Chef",
+      "resources": "Chef Zone",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  },
+  "Cuisines": {
+    "italian": {
+      "title": "Italian Cuisine",
+      "description": "Taste true Italy in your home. From handmade pasta to authentic pizza and exquisite risotto."
+    },
+    "french": {
+      "title": "French Cuisine",
+      "description": "Elegance and sophistication on your plate. Classic French techniques and flavors prepared by masters."
+    },
+    "asian": {
+      "title": "Asian Cuisine",
+      "description": "An exotic culinary journey. Sushi, Thai curry, Vietnamese pho, and many other oriental specialties."
+    },
+    "polish": {
+      "title": "Polish Cuisine",
+      "description": "Traditional Polish flavors with a modern twist. Dumplings, sour rye soup, and game meat like you've never tasted."
+    },
+    "vegetarian": {
+      "title": "Vegetarian Cuisine",
+      "description": "Creative and healthy meat-free dishes. Full flavor from fresh vegetables, herbs, and local products."
+    },
+    "fusion": {
+      "title": "Fusion Cuisine",
+      "description": "Bold flavor combinations from around the world. Unexpected compositions that will delight your palate."
+    }
+  },
+  "Locations": {
+    "warszawa": {
+      "title": "Chefs in Warsaw",
+      "description": "Top private chefs in the capital. Book an exquisite dinner in Warsaw and surrounding areas."
+    },
+    "krakow": {
+      "title": "Chefs in Krakow",
+      "description": "Culinary magic in the heart of Małopolska. Discover chefs available in Krakow."
+    },
+    "wroclaw": {
+      "title": "Chefs in Wroclaw",
+      "description": "Modern gastronomy in the Meeting Place. Find your chef in Wroclaw."
+    },
+    "gdansk": {
+      "title": "Chefs in Gdansk",
+      "description": "Fresh fish and seaside inspirations. Private chefs available in the Tricity area."
+    },
+    "poznan": {
+      "title": "Chefs in Poznan",
+      "description": "Greater Poland flavors and more. Book a professional chef in Poznan."
+    }
+  },
+  "Pages": {
+    "about": {
+      "title": "About Us",
+      "content": "We are enthusiasts who believe that the best food is the one shared with loved ones. Chef on Demand was born from a love for culinary arts and a desire to bring the restaurant experience to the comfort of your home."
+    },
+    "story": {
+      "title": "Our Story",
+      "content": "It all started in 2023 with a simple idea: why is booking a private chef so difficult? We decided to change that by creating a platform accessible to everyone."
+    },
+    "careers": {
+      "title": "Careers",
+      "content": "Join our team! We are looking for talented individuals who want to change the world of gastronomy."
+    },
+    "press": {
+      "title": "Press",
+      "content": "Press materials, logos, and media contact. Learn more about our mission."
+    },
+    "blog": {
+      "title": "Culinary Blog",
+      "content": "Inspirations, recipes, and interviews with our chefs. Discover the world of flavors with Chef on Demand."
+    },
+    "join": {
+      "title": "Join as Chef",
+      "content": "Are you a talented chef? Join our platform and cook for wonderful guests on your own terms."
+    },
+    "resources": {
+      "title": "Chef Zone",
+      "content": "Tools, guides, and support for our partners. Grow your business with us."
+    }
+  },
+  "ChefRegistration": {
+    "intro": {
+      "title": "Chef Application",
+      "welcome": "Welcome! Thank you for your interest in joining our platform. This detailed profile helps us verify your professionalism, ensure safety for our clients, and match you with the perfect bookings in Poland.",
+      "note": "Please complete all sections accurately. The process includes identity verification and a background check."
+    },
+    "stages": {
+      "1": "Identity",
+      "2": "Profile",
+      "3": "Logistics",
+      "4": "Legal",
+      "5": "Finalize"
+    },
+    "stage1": {
+      "title": "Stage 1: Core Identity & Verification",
+      "subtitle": "This data will be used for official checks and secure login.",
+      "fullName": "Full Legal Name",
+      "dob": "Date of Birth",
+      "pesel": "PESEL Number",
+      "address": "Residential Address in Poland",
+      "phone": "Contact Number",
+      "email": "Email Address",
+      "idType": "ID Type",
+      "idNumber": "ID Number",
+      "idFront": "ID Front",
+      "idBack": "ID Back",
+      "idSelfie": "Selfie with ID",
+      "taxType": "Tax Settlement Type",
+      "nip": "VAT ID (NIP)",
+      "companyName": "Company Name",
+      "iban": "Bank Account Number (IBAN)",
+      "options": {
+        "dowod": "ID Card",
+        "passport": "Passport",
+        "karta": "Residence Card",
+        "jdg": "Sole Proprietorship",
+        "contract": "Contract of Mandate / Specific Work"
+      }
+    },
+    "stage2": {
+      "title": "Stage 2: Professional Profile & Expertise",
+      "yearsExp": "Years of Professional Experience",
+      "education": "Formal Culinary Education",
+      "institution": "Institution Name & Qualification",
+      "employment": "Previous Notable Employment",
+      "certs": "Certificates",
+      "cuisine": "Primary Culinary Specialties",
+      "dietary": "Dietary Needs",
+      "style": "Describe your cooking style (3 sentences)",
+      "services": "Services Offered",
+      "options": {
+        "yes": "Yes",
+        "no": "No",
+        "sanepid": "Sanitary Book",
+        "haccp": "HACCP Training",
+        "health": "Health Certificate",
+        "firstaid": "First Aid",
+        "romantic": "Romantic Dinners (2 ppl)",
+        "family": "Family Dinners (4-6 ppl)",
+        "party": "Dinner Parties (7+ ppl)",
+        "business": "Business Lunches",
+        "lessons": "Cooking Lessons",
+        "mealprep": "Meal Prep",
+        "events": "Special Occasions",
+        "corporate": "Corporate Events"
+      }
+    },
+    "stage3": {
+      "title": "Stage 3: Logistics & Equipment",
+      "radius": "Service Radius (km)",
+      "transport": "Transportation",
+      "availability": "Availability",
+      "equipment": "Equipment & Ingredients",
+      "portable": "Do you have portable equipment?",
+      "shopping": "Shopping",
+      "rate": "Hourly Rate (PLN)",
+      "minHours": "Minimum Booking Hours",
+      "cancellation": "Cancellation Policy",
+      "options": {
+        "car": "Car",
+        "motorcycle": "Motorcycle",
+        "public": "Public Transport",
+        "bringAll": "I bring everything",
+        "bringEquip": "Equipment only",
+        "useClient": "Use client's equipment",
+        "shopClient": "Client purchases",
+        "shopReimburse": "I shop (reimbursed)",
+        "shopInclude": "Included in price"
+      }
+    },
+    "stage4": {
+      "title": "Stage 4: Legal & Safety",
+      "insurance": "Liability Insurance",
+      "uploadInsurance": "Upload Insurance Certificate",
+      "taxConfirm": "I understand I am responsible for my own tax and ZUS.",
+      "sanepidConfirm": "I confirm I have a valid Sanitary Book.",
+      "hygieneConfirm": "I agree to maintain highest hygiene standards.",
+      "physicalConfirm": "I am physically able to perform duties."
+    },
+    "stage5": {
+      "title": "Stage 5: Finalization",
+      "headshot": "Professional Headshot",
+      "portfolio": "Dish Photos (Portfolio)",
+      "socials": "Instagram/Website Link",
+      "backgroundCheck": "I consent to a background check (KRK).",
+      "agreement": "I agree to the Chef Agreement, Terms, and Privacy Policy.",
+      "marketing": "I agree to receive marketing offers.",
+      "source": "How did you hear about us?",
+      "submit": "APPLY FOR VERIFICATION"
+    }
+  },
+  "CuisinePages": {
+    "common": {
+      "findChef": "Find a Chef",
+      "aboutTitle": "About This Cuisine",
+      "popularDishes": "Popular Dishes",
+      "availableChefs": "Available Chefs",
+      "chefsSubtitle": "Our verified chefs specializing in this cuisine",
+      "reviews": "reviews",
+      "viewProfile": "View Profile",
+      "viewAllChefs": "View All Chefs",
+      "ctaTitle": "Book Your Chef Today",
+      "ctaSubtitle": "Experience authentic flavors prepared by a professional chef in the comfort of your home",
+      "bookNow": "Book Now"
+    },
+    "italian": {
+      "title": "Italian Cuisine",
+      "subtitle": "Authentic flavors of Italy in your home",
+      "description": "Italian cuisine is a symphony of fresh ingredients, simplicity, and passion. From handmade pasta to aromatic wood-fired pizza, each dish tells a story of regional traditions and family recipes passed down through generations.",
+      "features": [
+        "Fresh, imported ingredients",
+        "Traditional preparation techniques",
+        "Regional specialties"
+      ],
+      "chefs": [
+        {
+          "specialty": "Pasta & Risotto"
+        },
+        {
+          "specialty": "Pizza Napoletana"
+        },
+        {
+          "specialty": "Tuscan Cuisine"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Pasta Carbonara",
+          "description": "Classic Roman recipe with guanciale, eggs, and pecorino"
+        },
+        {
+          "name": "Pizza Margherita",
+          "description": "Traditional pizza with San Marzano, mozzarella, and basil"
+        },
+        {
+          "name": "Risotto ai Funghi",
+          "description": "Creamy risotto with wild mushrooms and parmesan"
+        }
+      ]
+    },
+    "asian": {
+      "title": "Asian Cuisine",
+      "subtitle": "An exotic journey through the flavors of Asia",
+      "description": "Asian cuisine is a fascinating mosaic of flavors, aromas, and culinary techniques. From delicate sushi to spicy curry, each region of Asia offers unique culinary experiences.",
+      "features": [
+        "Fresh, exotic ingredients",
+        "Authentic spices",
+        "Diverse cooking techniques"
+      ],
+      "chefs": [
+        {
+          "specialty": "Sushi & Sashimi"
+        },
+        {
+          "specialty": "Thai Curry"
+        },
+        {
+          "specialty": "Ramen & Pho"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Sushi Omakase",
+          "description": "Chef's choice - freshest fish and seafood"
+        },
+        {
+          "name": "Pad Thai",
+          "description": "Classic Thai stir-fried noodles with shrimp"
+        },
+        {
+          "name": "Ramen Tonkotsu",
+          "description": "Rich pork broth with noodles and egg"
+        }
+      ]
+    },
+    "polish": {
+      "title": "Polish Cuisine",
+      "subtitle": "Traditional flavors with a modern twist",
+      "description": "Polish cuisine is a wealth of flavors derived from centuries-old traditions. From hearty pierogi to aromatic bigos, each dish carries the history of Polish culinary culture.",
+      "features": [
+        "Local, seasonal ingredients",
+        "Traditional recipes",
+        "Modern presentation"
+      ],
+      "chefs": [
+        {
+          "specialty": "Pierogi & Dumplings"
+        },
+        {
+          "specialty": "Game Meat"
+        },
+        {
+          "specialty": "Traditional Soups"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Pierogi Ruskie",
+          "description": "Handmade dumplings with cheese and potatoes"
+        },
+        {
+          "name": "Żurek Staropolski",
+          "description": "Traditional sour rye soup with sausage and egg"
+        },
+        {
+          "name": "Wild Boar Tenderloin",
+          "description": "Game meat with cranberry sauce and Silesian dumplings"
+        }
+      ]
+    },
+    "french": {
+      "title": "French Cuisine",
+      "subtitle": "Elegance and sophistication on your plate",
+      "description": "French cuisine is culinary art in its purest form. Precise techniques, highest quality ingredients, and unmatched presentation make every meal a true work of art.",
+      "features": [
+        "Classic culinary techniques",
+        "Premium ingredients",
+        "Exquisite presentation"
+      ],
+      "chefs": [
+        {
+          "specialty": "Haute Cuisine"
+        },
+        {
+          "specialty": "Patisserie"
+        },
+        {
+          "specialty": "Bistro Classics"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Coq au Vin",
+          "description": "Chicken braised in red wine with mushrooms"
+        },
+        {
+          "name": "Bouillabaisse",
+          "description": "Provençal fish soup with saffron"
+        },
+        {
+          "name": "Crème Brûlée",
+          "description": "Classic dessert with vanilla cream and caramel"
+        }
+      ]
+    },
+    "vegetarian": {
+      "title": "Vegetarian Cuisine",
+      "subtitle": "Full flavor without meat",
+      "description": "Vegetarian cuisine proves that meatless dishes can be equally tasty, satisfying, and creative. Fresh vegetables, aromatic herbs, and diverse legumes create endless culinary possibilities.",
+      "features": [
+        "Fresh, organic vegetables",
+        "Creative compositions",
+        "Nutritious meals"
+      ],
+      "chefs": [
+        {
+          "specialty": "Plant-Based Cuisine"
+        },
+        {
+          "specialty": "Vegan Gourmet"
+        },
+        {
+          "specialty": "Healthy Eating"
+        }
+      ],
+      "dishes": [
+        {
+          "name": "Buddha Bowl",
+          "description": "Colorful bowl full of vegetables, quinoa, and hummus"
+        },
+        {
+          "name": "Vegetable Lasagne",
+          "description": "Layered casserole with vegetables and béchamel"
+        },
+        {
+          "name": "Asparagus Risotto",
+          "description": "Creamy risotto with green asparagus and parmesan"
+        }
+      ]
+    }
+  }
+}

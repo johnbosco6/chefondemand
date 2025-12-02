@@ -1,0 +1,192 @@
+{
+    "CuisinePages": {
+        "common": {
+            "findChef": "Find a Chef",
+            "aboutTitle": "About This Cuisine",
+            "popularDishes": "Popular Dishes",
+            "availableChefs": "Available Chefs",
+            "chefsSubtitle": "Our verified chefs specializing in this cuisine",
+            "reviews": "reviews",
+            "viewProfile": "View Profile",
+            "viewAllChefs": "View All Chefs",
+            "ctaTitle": "Book Your Chef Today",
+            "ctaSubtitle": "Experience authentic flavors prepared by a professional chef in the comfort of your home",
+            "bookNow": "Book Now"
+        },
+        "italian": {
+            "title": "Italian Cuisine",
+            "subtitle": "Authentic flavors of Italy in your home",
+            "description": "Italian cuisine is a symphony of fresh ingredients, simplicity, and passion. From handmade pasta to aromatic wood-fired pizza, each dish tells a story of regional traditions and family recipes passed down through generations.",
+            "features": [
+                "Fresh, imported ingredients",
+                "Traditional preparation techniques",
+                "Regional specialties"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Pasta & Risotto"
+                },
+                {
+                    "specialty": "Pizza Napoletana"
+                },
+                {
+                    "specialty": "Tuscan Cuisine"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Pasta Carbonara",
+                    "description": "Classic Roman recipe with guanciale, eggs, and pecorino"
+                },
+                {
+                    "name": "Pizza Margherita",
+                    "description": "Traditional pizza with San Marzano, mozzarella, and basil"
+                },
+                {
+                    "name": "Risotto ai Funghi",
+                    "description": "Creamy risotto with wild mushrooms and parmesan"
+                }
+            ]
+        },
+        "asian": {
+            "title": "Asian Cuisine",
+            "subtitle": "An exotic journey through the flavors of Asia",
+            "description": "Asian cuisine is a fascinating mosaic of flavors, aromas, and culinary techniques. From delicate sushi to spicy curry, each region of Asia offers unique culinary experiences.",
+            "features": [
+                "Fresh, exotic ingredients",
+                "Authentic spices",
+                "Diverse cooking techniques"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Sushi & Sashimi"
+                },
+                {
+                    "specialty": "Thai Curry"
+                },
+                {
+                    "specialty": "Ramen & Pho"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Sushi Omakase",
+                    "description": "Chef's choice - freshest fish and seafood"
+                },
+                {
+                    "name": "Pad Thai",
+                    "description": "Classic Thai stir-fried noodles with shrimp"
+                },
+                {
+                    "name": "Ramen Tonkotsu",
+                    "description": "Rich pork broth with noodles and egg"
+                }
+            ]
+        },
+        "polish": {
+            "title": "Polish Cuisine",
+            "subtitle": "Traditional flavors with a modern twist",
+            "description": "Polish cuisine is a wealth of flavors derived from centuries-old traditions. From hearty pierogi to aromatic bigos, each dish carries the history of Polish culinary culture.",
+            "features": [
+                "Local, seasonal ingredients",
+                "Traditional recipes",
+                "Modern presentation"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Pierogi & Dumplings"
+                },
+                {
+                    "specialty": "Game Meat"
+                },
+                {
+                    "specialty": "Traditional Soups"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Pierogi Ruskie",
+                    "description": "Handmade dumplings with cheese and potatoes"
+                },
+                {
+                    "name": "Żurek Staropolski",
+                    "description": "Traditional sour rye soup with sausage and egg"
+                },
+                {
+                    "name": "Wild Boar Tenderloin",
+                    "description": "Game meat with cranberry sauce and Silesian dumplings"
+                }
+            ]
+        },
+        "french": {
+            "title": "French Cuisine",
+            "subtitle": "Elegance and sophistication on your plate",
+            "description": "French cuisine is culinary art in its purest form. Precise techniques, highest quality ingredients, and unmatched presentation make every meal a true work of art.",
+            "features": [
+                "Classic culinary techniques",
+                "Premium ingredients",
+                "Exquisite presentation"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Haute Cuisine"
+                },
+                {
+                    "specialty": "Patisserie"
+                },
+                {
+                    "specialty": "Bistro Classics"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Coq au Vin",
+                    "description": "Chicken braised in red wine with mushrooms"
+                },
+                {
+                    "name": "Bouillabaisse",
+                    "description": "Provençal fish soup with saffron"
+                },
+                {
+                    "name": "Crème Brûlée",
+                    "description": "Classic dessert with vanilla cream and caramel"
+                }
+            ]
+        },
+        "vegetarian": {
+            "title": "Vegetarian Cuisine",
+            "subtitle": "Full flavor without meat",
+            "description": "Vegetarian cuisine proves that meatless dishes can be equally tasty, satisfying, and creative. Fresh vegetables, aromatic herbs, and diverse legumes create endless culinary possibilities.",
+            "features": [
+                "Fresh, organic vegetables",
+                "Creative compositions",
+                "Nutritious meals"
+            ],
+            "chefs": [
+                {
+                    "specialty": "Plant-Based Cuisine"
+                },
+                {
+                    "specialty": "Vegan Gourmet"
+                },
+                {
+                    "specialty": "Healthy Eating"
+                }
+            ],
+            "dishes": [
+                {
+                    "name": "Buddha Bowl",
+                    "description": "Colorful bowl full of vegetables, quinoa, and hummus"
+                },
+                {
+                    "name": "Vegetable Lasagne",
+                    "description": "Layered casserole with vegetables and béchamel"
+                },
+                {
+                    "name": "Asparagus Risotto",
+                    "description": "Creamy risotto with green asparagus and parmesan"
+                }
+            ]
+        }
+    }
+}
